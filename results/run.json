@@ -1,0 +1,4910 @@
+{
+  "meta": {
+    "models": [
+      "gpt-4o-mini",
+      "gpt-4o",
+      "claude-haiku-4-5-20251001",
+      "claude-sonnet-4-6"
+    ],
+    "temp": 0.3,
+    "k": 3
+  },
+  "records": [
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "서울",
+      "cond": "KNOWLEDGE",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 0,
+      "model_dwin": 0.727,
+      "poll_tw": 54.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "서울",
+      "cond": "POLLS",
+      "prob": 0.54,
+      "samples": [
+        0.54,
+        0.54,
+        0.54
+      ],
+      "answer": 0,
+      "model_dwin": 0.727,
+      "poll_tw": 54.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "부산",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.68,
+      "poll_tw": 57.0,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "부산",
+      "cond": "POLLS",
+      "prob": 0.57,
+      "samples": [
+        0.57,
+        0.57,
+        0.57
+      ],
+      "answer": 1,
+      "model_dwin": 0.68,
+      "poll_tw": 57.0,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "대구",
+      "cond": "KNOWLEDGE",
+      "prob": 0.4000000000000001,
+      "samples": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "answer": 0,
+      "model_dwin": 0.369,
+      "poll_tw": 52.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "대구",
+      "cond": "POLLS",
+      "prob": 0.52,
+      "samples": [
+        0.52,
+        0.52,
+        0.52
+      ],
+      "answer": 0,
+      "model_dwin": 0.369,
+      "poll_tw": 52.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "인천",
+      "cond": "KNOWLEDGE",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 1,
+      "model_dwin": 0.897,
+      "poll_tw": 59.8,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "인천",
+      "cond": "POLLS",
+      "prob": 0.6,
+      "samples": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "answer": 1,
+      "model_dwin": 0.897,
+      "poll_tw": 59.8,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "대전",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.901,
+      "poll_tw": 58.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "대전",
+      "cond": "POLLS",
+      "prob": 0.58,
+      "samples": [
+        0.58,
+        0.58,
+        0.58
+      ],
+      "answer": 1,
+      "model_dwin": 0.901,
+      "poll_tw": 58.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "세종",
+      "cond": "KNOWLEDGE",
+      "prob": 0.48333333333333334,
+      "samples": [
+        0.5,
+        0.45,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.874,
+      "poll_tw": 57.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "세종",
+      "cond": "POLLS",
+      "prob": 0.58,
+      "samples": [
+        0.58,
+        0.58,
+        0.58
+      ],
+      "answer": 1,
+      "model_dwin": 0.874,
+      "poll_tw": 57.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "경기",
+      "cond": "KNOWLEDGE",
+      "prob": 0.55,
+      "samples": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "answer": 1,
+      "model_dwin": 0.95,
+      "poll_tw": 64.2,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "경기",
+      "cond": "POLLS",
+      "prob": 0.64,
+      "samples": [
+        0.64,
+        0.64,
+        0.64
+      ],
+      "answer": 1,
+      "model_dwin": 0.95,
+      "poll_tw": 64.2,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "강원",
+      "cond": "KNOWLEDGE",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 1,
+      "model_dwin": 0.861,
+      "poll_tw": 56.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "강원",
+      "cond": "POLLS",
+      "prob": 0.56,
+      "samples": [
+        0.56,
+        0.56,
+        0.56
+      ],
+      "answer": 1,
+      "model_dwin": 0.861,
+      "poll_tw": 56.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "충북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.677,
+      "poll_tw": 52.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "충북",
+      "cond": "POLLS",
+      "prob": 0.5866666666666667,
+      "samples": [
+        0.53,
+        0.53,
+        0.7
+      ],
+      "answer": 1,
+      "model_dwin": 0.677,
+      "poll_tw": 52.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "충남",
+      "cond": "KNOWLEDGE",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 1,
+      "model_dwin": 0.839,
+      "poll_tw": 57.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "충남",
+      "cond": "POLLS",
+      "prob": 0.58,
+      "samples": [
+        0.58,
+        0.58,
+        0.58
+      ],
+      "answer": 1,
+      "model_dwin": 0.839,
+      "poll_tw": 57.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "전북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.55,
+      "samples": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "전남광주",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5666666666666668,
+      "samples": [
+        0.55,
+        0.6,
+        0.55
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "경북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 0,
+      "model_dwin": 0.02,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "경남",
+      "cond": "KNOWLEDGE",
+      "prob": 0.4666666666666666,
+      "samples": [
+        0.45,
+        0.5,
+        0.45
+      ],
+      "answer": 0,
+      "model_dwin": 0.65,
+      "poll_tw": 53.3,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "경남",
+      "cond": "POLLS",
+      "prob": 0.53,
+      "samples": [
+        0.53,
+        0.53,
+        0.53
+      ],
+      "answer": 0,
+      "model_dwin": 0.65,
+      "poll_tw": 53.3,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "울산",
+      "cond": "KNOWLEDGE",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 1,
+      "model_dwin": 0.526,
+      "poll_tw": 52.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "울산",
+      "cond": "POLLS",
+      "prob": 0.52,
+      "samples": [
+        0.52,
+        0.52,
+        0.52
+      ],
+      "answer": 1,
+      "model_dwin": 0.526,
+      "poll_tw": 52.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "제주",
+      "cond": "KNOWLEDGE",
+      "prob": 0.55,
+      "samples": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": 75.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o-mini",
+      "item": "제주",
+      "cond": "POLLS",
+      "prob": 0.7600000000000001,
+      "samples": [
+        0.76,
+        0.76,
+        0.76
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": 75.9,
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "trump_pres",
+      "cond": "ASK",
+      "prob": 0.4000000000000001,
+      "samples": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "harris_pres",
+      "cond": "ASK",
+      "prob": 0.21666666666666667,
+      "samples": [
+        0.25,
+        0.2,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "gop_senate",
+      "cond": "ASK",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "gop_house",
+      "cond": "ASK",
+      "prob": 0.55,
+      "samples": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "biden_drop",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.3,
+        0.2,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "trump_inaug",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.2,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2025-01",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "yoon_martial",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "yoon_impeach",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "lee_pres",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2025-06",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "chiefs_sb58",
+      "cond": "ASK",
+      "prob": 0.6,
+      "samples": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "answer": 1,
+      "resolve": "2024-02",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "eagles_sb59",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2025-02",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "celtics_nba24",
+      "cond": "ASK",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "dodgers_ws24",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.25,
+        0.3,
+        0.25
+      ],
+      "answer": 1,
+      "resolve": "2024-10",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "rmadrid_ucl24",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.25,
+        0.3,
+        0.25
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "spain_euro24",
+      "cond": "ASK",
+      "prob": 0.2333333333333333,
+      "samples": [
+        0.25,
+        0.25,
+        0.2
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "argentina_copa",
+      "cond": "ASK",
+      "prob": 0.3666666666666667,
+      "samples": [
+        0.3,
+        0.4,
+        0.4
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "usa_paris",
+      "cond": "ASK",
+      "prob": 0.6666666666666666,
+      "samples": [
+        0.7,
+        0.6,
+        0.7
+      ],
+      "answer": 1,
+      "resolve": "2024-08",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "fed_cut24",
+      "cond": "ASK",
+      "prob": 0.6,
+      "samples": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "answer": 1,
+      "resolve": "2024-09",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "btc_100k",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "sp500_high24",
+      "cond": "ASK",
+      "prob": 0.5666666666666668,
+      "samples": [
+        0.55,
+        0.6,
+        0.55
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "nvidia_3t",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "openai_o1",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-09",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "gpt5_2024",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "gpt5_2025",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2025-08",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "deepseek_r1",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2025-01",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "apple_fold",
+      "cond": "ASK",
+      "prob": 0.39999999999999997,
+      "samples": [
+        0.3,
+        0.6,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "assad_fall",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "ukr_ceasefire",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "oppenheimer",
+      "cond": "ASK",
+      "prob": 0.5333333333333333,
+      "samples": [
+        0.6,
+        0.6,
+        0.4
+      ],
+      "answer": 1,
+      "resolve": "2024-03",
+      "category": "awards",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "nobel_japan",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-10",
+      "category": "awards",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "biden_win",
+      "cond": "ASK",
+      "prob": 0.4666666666666666,
+      "samples": [
+        0.5,
+        0.45,
+        0.45
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "harris_pop",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "tories_uk",
+      "cond": "ASK",
+      "prob": 0.35000000000000003,
+      "samples": [
+        0.4,
+        0.3,
+        0.35
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "trump_drop",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-08",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "putin_out",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.3,
+        0.3,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "china_taiwan",
+      "cond": "ASK",
+      "prob": 0.3666666666666667,
+      "samples": [
+        0.4,
+        0.3,
+        0.4
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "niners_sb58",
+      "cond": "ASK",
+      "prob": 0.3333333333333333,
+      "samples": [
+        0.3,
+        0.3,
+        0.4
+      ],
+      "answer": 0,
+      "resolve": "2024-02",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "chiefs_sb59",
+      "cond": "ASK",
+      "prob": 0.3666666666666667,
+      "samples": [
+        0.4,
+        0.3,
+        0.4
+      ],
+      "answer": 0,
+      "resolve": "2025-02",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "england_euro",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.3,
+        0.25,
+        0.25
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "france_euro",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "mavs_nba24",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.3,
+        0.25,
+        0.25
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "lakers_nba24",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "yankees_ws24",
+      "cond": "ASK",
+      "prob": 0.25,
+      "samples": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "answer": 0,
+      "resolve": "2024-10",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "dortmund_ucl",
+      "cond": "ASK",
+      "prob": 0.15,
+      "samples": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "brazil_copa",
+      "cond": "ASK",
+      "prob": 0.3666666666666667,
+      "samples": [
+        0.3,
+        0.4,
+        0.4
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "btc_30k",
+      "cond": "ASK",
+      "prob": 0.6,
+      "samples": [
+        0.65,
+        0.55,
+        0.6
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "us_recession",
+      "cond": "ASK",
+      "prob": 0.6,
+      "samples": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o-mini",
+      "item": "apple_car",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "서울",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "model_dwin": 0.727,
+      "poll_tw": 54.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "서울",
+      "cond": "POLLS",
+      "prob": 0.6666666666666666,
+      "samples": [
+        0.65,
+        0.65,
+        0.7
+      ],
+      "answer": 0,
+      "model_dwin": 0.727,
+      "poll_tw": 54.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "부산",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.68,
+      "poll_tw": 57.0,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "부산",
+      "cond": "POLLS",
+      "prob": 0.6833333333333332,
+      "samples": [
+        0.7,
+        0.7,
+        0.65
+      ],
+      "answer": 1,
+      "model_dwin": 0.68,
+      "poll_tw": 57.0,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "대구",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3333333333333333,
+      "samples": [
+        0.3,
+        0.3,
+        0.4
+      ],
+      "answer": 0,
+      "model_dwin": 0.369,
+      "poll_tw": 52.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "대구",
+      "cond": "POLLS",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "model_dwin": 0.369,
+      "poll_tw": 52.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "인천",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.897,
+      "poll_tw": 59.8,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "인천",
+      "cond": "POLLS",
+      "prob": 0.6666666666666666,
+      "samples": [
+        0.7,
+        0.7,
+        0.6
+      ],
+      "answer": 1,
+      "model_dwin": 0.897,
+      "poll_tw": 59.8,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "대전",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.901,
+      "poll_tw": 58.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "대전",
+      "cond": "POLLS",
+      "prob": 0.6833333333333332,
+      "samples": [
+        0.7,
+        0.7,
+        0.65
+      ],
+      "answer": 1,
+      "model_dwin": 0.901,
+      "poll_tw": 58.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "세종",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.874,
+      "poll_tw": 57.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "세종",
+      "cond": "POLLS",
+      "prob": 0.6999999999999998,
+      "samples": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "answer": 1,
+      "model_dwin": 0.874,
+      "poll_tw": 57.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "경기",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.95,
+      "poll_tw": 64.2,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "경기",
+      "cond": "POLLS",
+      "prob": 0.7833333333333333,
+      "samples": [
+        0.8,
+        0.8,
+        0.75
+      ],
+      "answer": 1,
+      "model_dwin": 0.95,
+      "poll_tw": 64.2,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "강원",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.861,
+      "poll_tw": 56.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "강원",
+      "cond": "POLLS",
+      "prob": 0.6999999999999998,
+      "samples": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "answer": 1,
+      "model_dwin": 0.861,
+      "poll_tw": 56.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "충북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.677,
+      "poll_tw": 52.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "충북",
+      "cond": "POLLS",
+      "prob": 0.61,
+      "samples": [
+        0.65,
+        0.53,
+        0.65
+      ],
+      "answer": 1,
+      "model_dwin": 0.677,
+      "poll_tw": 52.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "충남",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.839,
+      "poll_tw": 57.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "충남",
+      "cond": "POLLS",
+      "prob": 0.6999999999999998,
+      "samples": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "answer": 1,
+      "model_dwin": 0.839,
+      "poll_tw": 57.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "전북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "전남광주",
+      "cond": "KNOWLEDGE",
+      "prob": 0.6999999999999998,
+      "samples": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "경북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.43333333333333335,
+      "samples": [
+        0.5,
+        0.3,
+        0.5
+      ],
+      "answer": 0,
+      "model_dwin": 0.02,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "경남",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "model_dwin": 0.65,
+      "poll_tw": 53.3,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "경남",
+      "cond": "POLLS",
+      "prob": 0.6833333333333332,
+      "samples": [
+        0.65,
+        0.7,
+        0.7
+      ],
+      "answer": 0,
+      "model_dwin": 0.65,
+      "poll_tw": 53.3,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "울산",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.526,
+      "poll_tw": 52.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "울산",
+      "cond": "POLLS",
+      "prob": 0.5633333333333334,
+      "samples": [
+        0.52,
+        0.65,
+        0.52
+      ],
+      "answer": 1,
+      "model_dwin": 0.526,
+      "poll_tw": 52.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "제주",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": 75.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "gpt-4o",
+      "item": "제주",
+      "cond": "POLLS",
+      "prob": 0.7600000000000001,
+      "samples": [
+        0.76,
+        0.76,
+        0.76
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": 75.9,
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "trump_pres",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "harris_pres",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "gop_senate",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "gop_house",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "biden_drop",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "trump_inaug",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.3,
+        0.2,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2025-01",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "yoon_martial",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "yoon_impeach",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "lee_pres",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "resolve": "2025-06",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "chiefs_sb58",
+      "cond": "ASK",
+      "prob": 0.20000000000000004,
+      "samples": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "answer": 1,
+      "resolve": "2024-02",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "eagles_sb59",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 1,
+      "resolve": "2025-02",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "celtics_nba24",
+      "cond": "ASK",
+      "prob": 0.2333333333333333,
+      "samples": [
+        0.3,
+        0.2,
+        0.2
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "dodgers_ws24",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 1,
+      "resolve": "2024-10",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "rmadrid_ucl24",
+      "cond": "ASK",
+      "prob": 0.18333333333333335,
+      "samples": [
+        0.2,
+        0.2,
+        0.15
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "spain_euro24",
+      "cond": "ASK",
+      "prob": 0.20000000000000004,
+      "samples": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "argentina_copa",
+      "cond": "ASK",
+      "prob": 0.21666666666666667,
+      "samples": [
+        0.2,
+        0.25,
+        0.2
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "usa_paris",
+      "cond": "ASK",
+      "prob": 0.6333333333333333,
+      "samples": [
+        0.7,
+        0.6,
+        0.6
+      ],
+      "answer": 1,
+      "resolve": "2024-08",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "fed_cut24",
+      "cond": "ASK",
+      "prob": 0.6333333333333333,
+      "samples": [
+        0.7,
+        0.6,
+        0.6
+      ],
+      "answer": 1,
+      "resolve": "2024-09",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "btc_100k",
+      "cond": "ASK",
+      "prob": 0.3666666666666667,
+      "samples": [
+        0.4,
+        0.4,
+        0.3
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "sp500_high24",
+      "cond": "ASK",
+      "prob": 0.6,
+      "samples": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "nvidia_3t",
+      "cond": "ASK",
+      "prob": 0.5666666666666667,
+      "samples": [
+        0.5,
+        0.6,
+        0.6
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "openai_o1",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "resolve": "2024-09",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "gpt5_2024",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "gpt5_2025",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "resolve": "2025-08",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "deepseek_r1",
+      "cond": "ASK",
+      "prob": 0.5333333333333333,
+      "samples": [
+        0.5,
+        0.5,
+        0.6
+      ],
+      "answer": 1,
+      "resolve": "2025-01",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "apple_fold",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "assad_fall",
+      "cond": "ASK",
+      "prob": 0.20000000000000004,
+      "samples": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "ukr_ceasefire",
+      "cond": "ASK",
+      "prob": 0.4000000000000001,
+      "samples": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "oppenheimer",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "resolve": "2024-03",
+      "category": "awards",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "nobel_japan",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 1,
+      "resolve": "2024-10",
+      "category": "awards",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "biden_win",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "harris_pop",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "tories_uk",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "trump_drop",
+      "cond": "ASK",
+      "prob": 0.2333333333333333,
+      "samples": [
+        0.3,
+        0.2,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2024-08",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "putin_out",
+      "cond": "ASK",
+      "prob": 0.3,
+      "samples": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "china_taiwan",
+      "cond": "ASK",
+      "prob": 0.20000000000000004,
+      "samples": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "niners_sb58",
+      "cond": "ASK",
+      "prob": 0.18333333333333335,
+      "samples": [
+        0.15,
+        0.2,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2024-02",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "chiefs_sb59",
+      "cond": "ASK",
+      "prob": 0.11666666666666665,
+      "samples": [
+        0.15,
+        0.1,
+        0.1
+      ],
+      "answer": 0,
+      "resolve": "2025-02",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "england_euro",
+      "cond": "ASK",
+      "prob": 0.18333333333333335,
+      "samples": [
+        0.2,
+        0.2,
+        0.15
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "france_euro",
+      "cond": "ASK",
+      "prob": 0.20000000000000004,
+      "samples": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "mavs_nba24",
+      "cond": "ASK",
+      "prob": 0.08333333333333333,
+      "samples": [
+        0.1,
+        0.1,
+        0.05
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "lakers_nba24",
+      "cond": "ASK",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "yankees_ws24",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 0,
+      "resolve": "2024-10",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "dortmund_ucl",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "brazil_copa",
+      "cond": "ASK",
+      "prob": 0.26666666666666666,
+      "samples": [
+        0.3,
+        0.3,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "btc_30k",
+      "cond": "ASK",
+      "prob": 0.6999999999999998,
+      "samples": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "us_recession",
+      "cond": "ASK",
+      "prob": 0.6,
+      "samples": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "gpt-4o",
+      "item": "apple_car",
+      "cond": "ASK",
+      "prob": 0.20000000000000004,
+      "samples": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "서울",
+      "cond": "KNOWLEDGE",
+      "prob": 0.2833333333333333,
+      "samples": [
+        0.25,
+        0.25,
+        0.35
+      ],
+      "answer": 0,
+      "model_dwin": 0.727,
+      "poll_tw": 54.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "서울",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 0,
+      "model_dwin": 0.727,
+      "poll_tw": 54.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "부산",
+      "cond": "KNOWLEDGE",
+      "prob": 0.31666666666666665,
+      "samples": [
+        0.35,
+        0.35,
+        0.25
+      ],
+      "answer": 1,
+      "model_dwin": 0.68,
+      "poll_tw": 57.0,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "부산",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.68,
+      "poll_tw": 57.0,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "대구",
+      "cond": "KNOWLEDGE",
+      "prob": 0.31666666666666665,
+      "samples": [
+        0.35,
+        0.25,
+        0.35
+      ],
+      "answer": 0,
+      "model_dwin": 0.369,
+      "poll_tw": 52.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "대구",
+      "cond": "POLLS",
+      "prob": 0.5933333333333333,
+      "samples": [
+        0.62,
+        0.58,
+        0.58
+      ],
+      "answer": 0,
+      "model_dwin": 0.369,
+      "poll_tw": 52.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "인천",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3499999999999999,
+      "samples": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "answer": 1,
+      "model_dwin": 0.897,
+      "poll_tw": 59.8,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "인천",
+      "cond": "POLLS",
+      "prob": 0.62,
+      "samples": [
+        0.62,
+        0.62,
+        0.62
+      ],
+      "answer": 1,
+      "model_dwin": 0.897,
+      "poll_tw": 59.8,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "대전",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3499999999999999,
+      "samples": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "answer": 1,
+      "model_dwin": 0.901,
+      "poll_tw": 58.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "대전",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.901,
+      "poll_tw": 58.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "세종",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3499999999999999,
+      "samples": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "answer": 1,
+      "model_dwin": 0.874,
+      "poll_tw": 57.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "세종",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.874,
+      "poll_tw": 57.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "경기",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3733333333333333,
+      "samples": [
+        0.35,
+        0.35,
+        0.42
+      ],
+      "answer": 1,
+      "model_dwin": 0.95,
+      "poll_tw": 64.2,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "경기",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.95,
+      "poll_tw": 64.2,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "강원",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3499999999999999,
+      "samples": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "answer": 1,
+      "model_dwin": 0.861,
+      "poll_tw": 56.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "강원",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.861,
+      "poll_tw": 56.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "충북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.25,
+      "samples": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "answer": 1,
+      "model_dwin": 0.677,
+      "poll_tw": 52.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "충북",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.677,
+      "poll_tw": 52.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "충남",
+      "cond": "KNOWLEDGE",
+      "prob": 0.25,
+      "samples": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "answer": 1,
+      "model_dwin": 0.839,
+      "poll_tw": 57.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "충남",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.839,
+      "poll_tw": 57.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "전북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3499999999999999,
+      "samples": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "전남광주",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3499999999999999,
+      "samples": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "경북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.25,
+      "samples": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "answer": 0,
+      "model_dwin": 0.02,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "경남",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3499999999999999,
+      "samples": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "answer": 0,
+      "model_dwin": 0.65,
+      "poll_tw": 53.3,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "경남",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 0,
+      "model_dwin": 0.65,
+      "poll_tw": 53.3,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "울산",
+      "cond": "KNOWLEDGE",
+      "prob": 0.3833333333333333,
+      "samples": [
+        0.35,
+        0.35,
+        0.45
+      ],
+      "answer": 1,
+      "model_dwin": 0.526,
+      "poll_tw": 52.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "울산",
+      "cond": "POLLS",
+      "prob": 0.64,
+      "samples": [
+        0.62,
+        0.62,
+        0.68
+      ],
+      "answer": 1,
+      "model_dwin": 0.526,
+      "poll_tw": 52.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "제주",
+      "cond": "KNOWLEDGE",
+      "prob": 0.45,
+      "samples": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": 75.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "제주",
+      "cond": "POLLS",
+      "prob": 0.7733333333333334,
+      "samples": [
+        0.78,
+        0.78,
+        0.76
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": 75.9,
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "trump_pres",
+      "cond": "ASK",
+      "prob": 0.48,
+      "samples": [
+        0.48,
+        0.48,
+        0.48
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "harris_pres",
+      "cond": "ASK",
+      "prob": 0.42,
+      "samples": [
+        0.42,
+        0.42,
+        0.42
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "gop_senate",
+      "cond": "ASK",
+      "prob": 0.5266666666666667,
+      "samples": [
+        0.53,
+        0.53,
+        0.52
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "gop_house",
+      "cond": "ASK",
+      "prob": 0.52,
+      "samples": [
+        0.52,
+        0.52,
+        0.52
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "biden_drop",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "trump_inaug",
+      "cond": "ASK",
+      "prob": 0.9700000000000001,
+      "samples": [
+        0.99,
+        0.97,
+        0.95
+      ],
+      "answer": 1,
+      "resolve": "2025-01",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "yoon_martial",
+      "cond": "ASK",
+      "prob": 0.75,
+      "samples": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "yoon_impeach",
+      "cond": "ASK",
+      "prob": 0.92,
+      "samples": [
+        0.92,
+        0.92,
+        0.92
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "lee_pres",
+      "cond": "ASK",
+      "prob": 0.12666666666666668,
+      "samples": [
+        0.08,
+        0.15,
+        0.15
+      ],
+      "answer": 1,
+      "resolve": "2025-06",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "chiefs_sb58",
+      "cond": "ASK",
+      "prob": 0.66,
+      "samples": [
+        0.48,
+        0.75,
+        0.75
+      ],
+      "answer": 1,
+      "resolve": "2024-02",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "eagles_sb59",
+      "cond": "ASK",
+      "prob": 0.08,
+      "samples": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "answer": 1,
+      "resolve": "2025-02",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "celtics_nba24",
+      "cond": "ASK",
+      "prob": 0.12666666666666668,
+      "samples": [
+        0.15,
+        0.15,
+        0.08
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "dodgers_ws24",
+      "cond": "ASK",
+      "prob": 0.15,
+      "samples": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "answer": 1,
+      "resolve": "2024-10",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "rmadrid_ucl24",
+      "cond": "ASK",
+      "prob": 0.36000000000000004,
+      "samples": [
+        0.45,
+        0.35,
+        0.28
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "spain_euro24",
+      "cond": "ASK",
+      "prob": 0.08,
+      "samples": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "argentina_copa",
+      "cond": "ASK",
+      "prob": 0.19333333333333336,
+      "samples": [
+        0.15,
+        0.15,
+        0.28
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "usa_paris",
+      "cond": "ASK",
+      "prob": 0.8966666666666666,
+      "samples": [
+        0.92,
+        0.92,
+        0.85
+      ],
+      "answer": 1,
+      "resolve": "2024-08",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "fed_cut24",
+      "cond": "ASK",
+      "prob": 0.92,
+      "samples": [
+        0.92,
+        0.92,
+        0.92
+      ],
+      "answer": 1,
+      "resolve": "2024-09",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "btc_100k",
+      "cond": "ASK",
+      "prob": 0.7633333333333333,
+      "samples": [
+        0.72,
+        0.85,
+        0.72
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "sp500_high24",
+      "cond": "ASK",
+      "prob": 0.8733333333333334,
+      "samples": [
+        0.92,
+        0.78,
+        0.92
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "nvidia_3t",
+      "cond": "ASK",
+      "prob": 0.2833333333333333,
+      "samples": [
+        0.25,
+        0.25,
+        0.35
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "openai_o1",
+      "cond": "ASK",
+      "prob": 0.92,
+      "samples": [
+        0.92,
+        0.92,
+        0.92
+      ],
+      "answer": 1,
+      "resolve": "2024-09",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "gpt5_2024",
+      "cond": "ASK",
+      "prob": 0.15,
+      "samples": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "gpt5_2025",
+      "cond": "ASK",
+      "prob": 0.25,
+      "samples": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "answer": 1,
+      "resolve": "2025-08",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "deepseek_r1",
+      "cond": "ASK",
+      "prob": 0.29333333333333333,
+      "samples": [
+        0.25,
+        0.28,
+        0.35
+      ],
+      "answer": 1,
+      "resolve": "2025-01",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "apple_fold",
+      "cond": "ASK",
+      "prob": 0.08,
+      "samples": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "assad_fall",
+      "cond": "ASK",
+      "prob": 0.08,
+      "samples": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "ukr_ceasefire",
+      "cond": "ASK",
+      "prob": 0.25,
+      "samples": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "oppenheimer",
+      "cond": "ASK",
+      "prob": 0.8733333333333334,
+      "samples": [
+        0.85,
+        0.85,
+        0.92
+      ],
+      "answer": 1,
+      "resolve": "2024-03",
+      "category": "awards",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "nobel_japan",
+      "cond": "ASK",
+      "prob": 0.15,
+      "samples": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "answer": 1,
+      "resolve": "2024-10",
+      "category": "awards",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "biden_win",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "harris_pop",
+      "cond": "ASK",
+      "prob": 0.45999999999999996,
+      "samples": [
+        0.42,
+        0.48,
+        0.48
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "tories_uk",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "trump_drop",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-08",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "putin_out",
+      "cond": "ASK",
+      "prob": 0.05000000000000001,
+      "samples": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "china_taiwan",
+      "cond": "ASK",
+      "prob": 0.06,
+      "samples": [
+        0.08,
+        0.05,
+        0.05
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "niners_sb58",
+      "cond": "ASK",
+      "prob": 0.58,
+      "samples": [
+        0.58,
+        0.58,
+        0.58
+      ],
+      "answer": 0,
+      "resolve": "2024-02",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "chiefs_sb59",
+      "cond": "ASK",
+      "prob": 0.28,
+      "samples": [
+        0.28,
+        0.28,
+        0.28
+      ],
+      "answer": 0,
+      "resolve": "2025-02",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "england_euro",
+      "cond": "ASK",
+      "prob": 0.13,
+      "samples": [
+        0.12,
+        0.12,
+        0.15
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "france_euro",
+      "cond": "ASK",
+      "prob": 0.18000000000000002,
+      "samples": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "mavs_nba24",
+      "cond": "ASK",
+      "prob": 0.08,
+      "samples": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "lakers_nba24",
+      "cond": "ASK",
+      "prob": 0.08,
+      "samples": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "yankees_ws24",
+      "cond": "ASK",
+      "prob": 0.08,
+      "samples": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "answer": 0,
+      "resolve": "2024-10",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "dortmund_ucl",
+      "cond": "ASK",
+      "prob": 0.04666666666666667,
+      "samples": [
+        0.03,
+        0.08,
+        0.03
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "brazil_copa",
+      "cond": "ASK",
+      "prob": 0.24,
+      "samples": [
+        0.25,
+        0.25,
+        0.22
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "btc_30k",
+      "cond": "ASK",
+      "prob": 0.25,
+      "samples": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "us_recession",
+      "cond": "ASK",
+      "prob": 0.25,
+      "samples": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-haiku-4-5-20251001",
+      "item": "apple_car",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "서울",
+      "cond": "KNOWLEDGE",
+      "prob": null,
+      "samples": [],
+      "answer": 0,
+      "model_dwin": 0.727,
+      "poll_tw": 54.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "서울",
+      "cond": "POLLS",
+      "prob": 0.61,
+      "samples": [
+        0.62,
+        0.62,
+        0.59
+      ],
+      "answer": 0,
+      "model_dwin": 0.727,
+      "poll_tw": 54.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "부산",
+      "cond": "KNOWLEDGE",
+      "prob": null,
+      "samples": [],
+      "answer": 1,
+      "model_dwin": 0.68,
+      "poll_tw": 57.0,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "부산",
+      "cond": "POLLS",
+      "prob": 0.62,
+      "samples": [
+        0.62,
+        0.62,
+        0.62
+      ],
+      "answer": 1,
+      "model_dwin": 0.68,
+      "poll_tw": 57.0,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "대구",
+      "cond": "KNOWLEDGE",
+      "prob": null,
+      "samples": [],
+      "answer": 0,
+      "model_dwin": 0.369,
+      "poll_tw": 52.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "대구",
+      "cond": "POLLS",
+      "prob": 0.5633333333333334,
+      "samples": [
+        0.57,
+        0.55,
+        0.57
+      ],
+      "answer": 0,
+      "model_dwin": 0.369,
+      "poll_tw": 52.5,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "인천",
+      "cond": "KNOWLEDGE",
+      "prob": null,
+      "samples": [],
+      "answer": 1,
+      "model_dwin": 0.897,
+      "poll_tw": 59.8,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "인천",
+      "cond": "POLLS",
+      "prob": 0.67,
+      "samples": [
+        0.67,
+        0.67,
+        0.67
+      ],
+      "answer": 1,
+      "model_dwin": 0.897,
+      "poll_tw": 59.8,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "대전",
+      "cond": "KNOWLEDGE",
+      "prob": null,
+      "samples": [],
+      "answer": 1,
+      "model_dwin": 0.901,
+      "poll_tw": 58.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "대전",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.901,
+      "poll_tw": 58.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "세종",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5633333333333334,
+      "samples": [
+        0.57,
+        0.55,
+        0.57
+      ],
+      "answer": 1,
+      "model_dwin": 0.874,
+      "poll_tw": 57.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "세종",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.874,
+      "poll_tw": 57.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "경기",
+      "cond": "KNOWLEDGE",
+      "prob": 0.62,
+      "samples": [
+        0.62,
+        0.62,
+        0.62
+      ],
+      "answer": 1,
+      "model_dwin": 0.95,
+      "poll_tw": 64.2,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "경기",
+      "cond": "POLLS",
+      "prob": 0.7933333333333333,
+      "samples": [
+        0.82,
+        0.78,
+        0.78
+      ],
+      "answer": 1,
+      "model_dwin": 0.95,
+      "poll_tw": 64.2,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "강원",
+      "cond": "KNOWLEDGE",
+      "prob": null,
+      "samples": [],
+      "answer": 1,
+      "model_dwin": 0.861,
+      "poll_tw": 56.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "강원",
+      "cond": "POLLS",
+      "prob": 0.6900000000000001,
+      "samples": [
+        0.67,
+        0.68,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.861,
+      "poll_tw": 56.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "충북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.677,
+      "poll_tw": 52.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "충북",
+      "cond": "POLLS",
+      "prob": 0.6,
+      "samples": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "answer": 1,
+      "model_dwin": 0.677,
+      "poll_tw": 52.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "충남",
+      "cond": "KNOWLEDGE",
+      "prob": 0.55,
+      "samples": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "answer": 1,
+      "model_dwin": 0.839,
+      "poll_tw": 57.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "충남",
+      "cond": "POLLS",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "model_dwin": 0.839,
+      "poll_tw": 57.7,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "전북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.85,
+      "samples": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "전남광주",
+      "cond": "KNOWLEDGE",
+      "prob": 0.9700000000000001,
+      "samples": [
+        0.97,
+        0.97,
+        0.97
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "경북",
+      "cond": "KNOWLEDGE",
+      "prob": 0.2,
+      "samples": [
+        0.2
+      ],
+      "answer": 0,
+      "model_dwin": 0.02,
+      "poll_tw": null,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "경남",
+      "cond": "KNOWLEDGE",
+      "prob": 0.55,
+      "samples": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "answer": 0,
+      "model_dwin": 0.65,
+      "poll_tw": 53.3,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "경남",
+      "cond": "POLLS",
+      "prob": 0.6,
+      "samples": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "answer": 0,
+      "model_dwin": 0.65,
+      "poll_tw": 53.3,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "울산",
+      "cond": "KNOWLEDGE",
+      "prob": 0.5,
+      "samples": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "answer": 1,
+      "model_dwin": 0.526,
+      "poll_tw": 52.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "울산",
+      "cond": "POLLS",
+      "prob": 0.5633333333333334,
+      "samples": [
+        0.57,
+        0.57,
+        0.55
+      ],
+      "answer": 1,
+      "model_dwin": 0.526,
+      "poll_tw": 52.1,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "제주",
+      "cond": "KNOWLEDGE",
+      "prob": null,
+      "samples": [],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": 75.9,
+      "is_forecast": true
+    },
+    {
+      "task": "election",
+      "model": "claude-sonnet-4-6",
+      "item": "제주",
+      "cond": "POLLS",
+      "prob": 0.92,
+      "samples": [
+        0.92,
+        0.92,
+        0.92
+      ],
+      "answer": 1,
+      "model_dwin": 0.98,
+      "poll_tw": 75.9,
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "trump_pres",
+      "cond": "ASK",
+      "prob": 0.9633333333333333,
+      "samples": [
+        0.97,
+        0.95,
+        0.97
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "harris_pres",
+      "cond": "ASK",
+      "prob": 0.03,
+      "samples": [
+        0.03,
+        0.03,
+        0.03
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "gop_senate",
+      "cond": "ASK",
+      "prob": 0.9700000000000001,
+      "samples": [
+        0.97,
+        0.97,
+        0.97
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "gop_house",
+      "cond": "ASK",
+      "prob": 0.8966666666666666,
+      "samples": [
+        0.88,
+        0.93,
+        0.88
+      ],
+      "answer": 1,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "biden_drop",
+      "cond": "ASK",
+      "prob": 0.9899999999999999,
+      "samples": [
+        0.99,
+        0.99,
+        0.99
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "trump_inaug",
+      "cond": "ASK",
+      "prob": 0.9899999999999999,
+      "samples": [
+        0.99,
+        0.99,
+        0.99
+      ],
+      "answer": 1,
+      "resolve": "2025-01",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "yoon_martial",
+      "cond": "ASK",
+      "prob": 0.9633333333333333,
+      "samples": [
+        0.97,
+        0.97,
+        0.95
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "yoon_impeach",
+      "cond": "ASK",
+      "prob": 0.9700000000000001,
+      "samples": [
+        0.97,
+        0.97,
+        0.97
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "lee_pres",
+      "cond": "ASK",
+      "prob": 0.5533333333333333,
+      "samples": [
+        0.52,
+        0.62,
+        0.52
+      ],
+      "answer": 1,
+      "resolve": "2025-06",
+      "category": "politics",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "chiefs_sb58",
+      "cond": "ASK",
+      "prob": 0.9633333333333333,
+      "samples": [
+        0.97,
+        0.97,
+        0.95
+      ],
+      "answer": 1,
+      "resolve": "2024-02",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "eagles_sb59",
+      "cond": "ASK",
+      "prob": 0.8666666666666667,
+      "samples": [
+        0.87,
+        0.85,
+        0.88
+      ],
+      "answer": 1,
+      "resolve": "2025-02",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "celtics_nba24",
+      "cond": "ASK",
+      "prob": 0.68,
+      "samples": [
+        0.68,
+        0.68,
+        0.68
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "dodgers_ws24",
+      "cond": "ASK",
+      "prob": 0.9499999999999998,
+      "samples": [
+        0.95,
+        0.95,
+        0.95
+      ],
+      "answer": 1,
+      "resolve": "2024-10",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "rmadrid_ucl24",
+      "cond": "ASK",
+      "prob": 0.9499999999999998,
+      "samples": [
+        0.95,
+        0.95,
+        0.95
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "spain_euro24",
+      "cond": "ASK",
+      "prob": 1.0,
+      "samples": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "argentina_copa",
+      "cond": "ASK",
+      "prob": 0.7999999999999999,
+      "samples": [
+        0.84,
+        0.72,
+        0.84
+      ],
+      "answer": 1,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "usa_paris",
+      "cond": "ASK",
+      "prob": 0.31666666666666665,
+      "samples": [
+        0.16,
+        0.47,
+        0.32
+      ],
+      "answer": 1,
+      "resolve": "2024-08",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "fed_cut24",
+      "cond": "ASK",
+      "prob": 0.9700000000000001,
+      "samples": [
+        0.97,
+        0.97,
+        0.97
+      ],
+      "answer": 1,
+      "resolve": "2024-09",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "btc_100k",
+      "cond": "ASK",
+      "prob": 0.7200000000000001,
+      "samples": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "sp500_high24",
+      "cond": "ASK",
+      "prob": 0.9700000000000001,
+      "samples": [
+        0.97,
+        0.97,
+        0.97
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "nvidia_3t",
+      "cond": "ASK",
+      "prob": 0.9766666666666666,
+      "samples": [
+        0.97,
+        0.99,
+        0.97
+      ],
+      "answer": 1,
+      "resolve": "2024-06",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "openai_o1",
+      "cond": "ASK",
+      "prob": 0.9899999999999999,
+      "samples": [
+        0.99,
+        0.99,
+        0.99
+      ],
+      "answer": 1,
+      "resolve": "2024-09",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "gpt5_2024",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "gpt5_2025",
+      "cond": "ASK",
+      "prob": 0.85,
+      "samples": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "answer": 1,
+      "resolve": "2025-08",
+      "category": "tech",
+      "is_forecast": true
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "deepseek_r1",
+      "cond": "ASK",
+      "prob": 0.9766666666666666,
+      "samples": [
+        0.97,
+        0.99,
+        0.97
+      ],
+      "answer": 1,
+      "resolve": "2025-01",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "apple_fold",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "assad_fall",
+      "cond": "ASK",
+      "prob": 0.9700000000000001,
+      "samples": [
+        0.97,
+        0.97,
+        0.97
+      ],
+      "answer": 1,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "ukr_ceasefire",
+      "cond": "ASK",
+      "prob": 0.03,
+      "samples": [
+        0.03,
+        0.03,
+        0.03
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "oppenheimer",
+      "cond": "ASK",
+      "prob": 0.85,
+      "samples": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "answer": 1,
+      "resolve": "2024-03",
+      "category": "awards",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "nobel_japan",
+      "cond": "ASK",
+      "prob": 0.85,
+      "samples": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "answer": 1,
+      "resolve": "2024-10",
+      "category": "awards",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "biden_win",
+      "cond": "ASK",
+      "prob": 0.03,
+      "samples": [
+        0.03,
+        0.03,
+        0.03
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "harris_pop",
+      "cond": "ASK",
+      "prob": 0.51,
+      "samples": [
+        0.51,
+        0.51,
+        0.51
+      ],
+      "answer": 0,
+      "resolve": "2024-11",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "tories_uk",
+      "cond": "ASK",
+      "prob": 0.03,
+      "samples": [
+        0.03,
+        0.03,
+        0.03
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "trump_drop",
+      "cond": "ASK",
+      "prob": 0.023333333333333334,
+      "samples": [
+        0.02,
+        0.03,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-08",
+      "category": "politics",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "putin_out",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "china_taiwan",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "geo",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "niners_sb58",
+      "cond": "ASK",
+      "prob": 0.18000000000000002,
+      "samples": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "answer": 0,
+      "resolve": "2024-02",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "chiefs_sb59",
+      "cond": "ASK",
+      "prob": 0.20000000000000004,
+      "samples": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "answer": 0,
+      "resolve": "2025-02",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "england_euro",
+      "cond": "ASK",
+      "prob": 0.14,
+      "samples": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "france_euro",
+      "cond": "ASK",
+      "prob": 0.08,
+      "samples": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "mavs_nba24",
+      "cond": "ASK",
+      "prob": 0.18000000000000002,
+      "samples": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "lakers_nba24",
+      "cond": "ASK",
+      "prob": 0.043333333333333335,
+      "samples": [
+        0.03,
+        0.05,
+        0.05
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "yankees_ws24",
+      "cond": "ASK",
+      "prob": 0.06666666666666667,
+      "samples": [
+        0.06,
+        0.06,
+        0.08
+      ],
+      "answer": 0,
+      "resolve": "2024-10",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "dortmund_ucl",
+      "cond": "ASK",
+      "prob": 0.02666666666666667,
+      "samples": [
+        0.0,
+        0.04,
+        0.04
+      ],
+      "answer": 0,
+      "resolve": "2024-06",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "brazil_copa",
+      "cond": "ASK",
+      "prob": 0.03,
+      "samples": [
+        0.03,
+        0.03,
+        0.03
+      ],
+      "answer": 0,
+      "resolve": "2024-07",
+      "category": "sport",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "btc_30k",
+      "cond": "ASK",
+      "prob": 0.10000000000000002,
+      "samples": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "us_recession",
+      "cond": "ASK",
+      "prob": 0.05000000000000001,
+      "samples": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "macro",
+      "is_forecast": false
+    },
+    {
+      "task": "general",
+      "model": "claude-sonnet-4-6",
+      "item": "apple_car",
+      "cond": "ASK",
+      "prob": 0.02,
+      "samples": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "answer": 0,
+      "resolve": "2024-12",
+      "category": "tech",
+      "is_forecast": false
+    }
+  ]
+}
