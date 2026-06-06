@@ -17,6 +17,14 @@
 <p align="center"><img alt="money shot" src="paper/figs/fig2_election.png" width="92%"></p>
 <p align="center"><sub>The same 16 races of the 2026 Korean local election, forecast by four LLMs and by a simple poll+fundamentals model. Lower Brier is better; the purple line is the statistical model, the dashed line is always saying 50%. Giving the LLM the polls (green) helps; the stats model still wins.</sub></p>
 
+<table>
+<tr>
+<td width="33%"><img alt="calibration blink" src="paper/figs/gif1_calibration.gif"><br><sub>What calibration <i>should</i> look like vs what LLMs actually do.</sub></td>
+<td width="33%"><img alt="election race" src="paper/figs/gif2_election_race.gif"><br><sub>The election head-to-head: the stats model (purple) wins.</sub></td>
+<td width="33%"><img alt="retrieval vs forecast" src="paper/figs/gif3_retrieval.gif"><br><sub>The same models remembering the past vs forecasting the future.</sub></td>
+</tr>
+</table>
+
 ## The question
 
 A language model will happily put a number on the future. Is that number worth anything? We test it the only way that cannot be gamed: on events that resolve **after the model's training cutoff**, so there is no answer to retrieve, only a forecast to reason out. A static benchmark can be memorized; tomorrow cannot.
@@ -83,7 +91,8 @@ export OPENAI_API_KEY=sk-...  ANTHROPIC_API_KEY=sk-ant-...
 
 python -m src.run        # elicit forecasts (cached)
 python -m src.analyze    # Brier, calibration, head-to-head -> results/summary.json
-python -m src.viz        # figures
+python -m src.viz        # static figures
+python -m src.gifs       # animated GIFs
 ```
 
 Generations are content-cached, so a re-run reproduces the same numbers.
